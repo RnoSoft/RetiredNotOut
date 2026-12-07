@@ -109,7 +109,21 @@
 
 <p>After visiting Lake Vyrnwy in 2008, we drove around the hills close to the lake. I can’t remember driving along this road, but back then I’d have been OK with it. Now, I’d be terrified.</p>
 
-<p>I haven’t written this page yet; it’s here because I wanted to link to it from my two previous diary posts. I’ll complete it very soon, after my trip to Llandudno.</p>
+<p>I want a database of the external and internal links I use on my webpages; each link has a name and the page’s internet location. For example, <em>Camra.Pubs.Lancaster.Gregson</em> is the name of a link to the Camra Pubs page describing the Gregson in Lancaster. The page location is <em>https://camra.org.uk/pubs/gregson-lancaster-119346</em>. In my markdown I want to refer to the link by name. When the page is rendered (when its HTML is generated), the name is replaced with the location. An example of an internal link: <em>Contact</em> links to my contact page <em>/contact</em> (note: internal links do not include the domain name or https).</p>
+
+<p>Whenever I build a new version of my website, I want to record which page uses which link. Then every week I can check my links to see if any have been deleted or updated. For those that change, I can easily find the pages using the link and correct them.</p>
+
+<p>The best way to do this is with a component: <em>&lt;LinkExternal id=”Camra.Pubs.Lancaster.Gregson” slug={frontmatter.slug}&gt;the Gregson, Lancaster&lt;/LinkExternal&gt;</em>. <em>LinkExternal</em> is the name of the component for adding external links to a web page. The parameter <em>id</em> is the name of the link. The parameter <em>slug</em> is the location of the page on the internet. The text <em>the Gregson Lancaster</em> is the HTML text for the link. There will also be a component named <em>LinkInternal</em> for internal links.</p>
+
+<p>The component reads the database to get the link’s location and then updates it to record the page using it.</p>
+
+<h2 id="easier-said-than-done">Easier Said than Done</h2>
+
+<p><br />
+<br />
+<br /></p>
+
+<p>This page needs to be completed; it’s here because I wanted to link to it from my two previous diary posts. I’ll complete it when I return from  Llandudno next weekend.</p>
 
 
     </section>
